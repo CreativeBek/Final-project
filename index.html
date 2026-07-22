@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cosmic Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header>
+        <nav>
+            <h1 class="logo">Cosmic Explorer</h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#planets">Planets</a></li>
+                <li><a href="#facts">Space Facts</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+                <p class="small-title">WELCOME TO SPACE</p>
+
+                <h2>Explore Our Solar System</h2>
+
+                <p>
+                    Travel through space and discover the planets that
+                    make up our solar system.
+                </p>
+
+                <a href="#planets" class="explore-button">
+                    Start Exploring
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- PLANETS -->
+        <section id="planets" class="section">
+
+            <h2>Explore the Planets</h2>
+
+            <p class="section-intro">
+                Select a planet to discover an interesting fact.
+            </p>
+
+            <div class="planet-grid">
+
+                <article class="planet-card">
+                    <div class="planet mercury"></div>
+                    <h3>Mercury</h3>
+                    <p>The closest planet to the Sun.</p>
+
+                    <button
+                        class="planet-button"
+                        data-planet="Mercury"
+                        data-fact="Mercury is the smallest planet in our solar system and completes an orbit around the Sun in only 88 Earth days.">
+                        Explore Mercury
+                    </button>
+                </article>
+
+
+                <article class="planet-card">
+                    <div class="planet venus"></div>
+                    <h3>Venus</h3>
+                    <p>The hottest planet in our solar system.</p>
+
+                    <button
+                        class="planet-button"
+                        data-planet="Venus"
+                        data-fact="Venus is covered by thick clouds that trap heat, making it the hottest planet in the solar system.">
+                        Explore Venus
+                    </button>
+                </article>
+
+
+                <article class="planet-card">
+                    <div class="planet earth"></div>
+                    <h3>Earth</h3>
+                    <p>Our home planet.</p>
+
+                    <button
+                        class="planet-button"
+                        data-planet="Earth"
+                        data-fact="Earth is the only planet currently known to support life and has liquid water covering most of its surface.">
+                        Explore Earth
+                    </button>
+                </article>
+
+
+                <article class="planet-card">
+                    <div class="planet mars"></div>
+                    <h3>Mars</h3>
+                    <p>Known as the Red Planet.</p>
+
+                    <button
+                        class="planet-button"
+                        data-planet="Mars"
+                        data-fact="Mars appears red because iron minerals in its soil oxidize, or rust.">
+                        Explore Mars
+                    </button>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SPACE FACTS -->
+        <section id="facts" class="facts-section">
+
+            <div class="facts-content">
+
+                <h2>Did You Know?</h2>
+
+                <p>
+                    Our solar system formed approximately 4.6 billion
+                    years ago. It contains the Sun, eight planets,
+                    dwarf planets, moons, asteroids, and comets.
+                </p>
+
+                <p>
+                    Jupiter is the largest planet, while Mercury is
+                    the smallest.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUIZ PREVIEW -->
+        <section id="quiz" class="section quiz-section">
+
+            <h2>Test Your Space Knowledge</h2>
+
+            <p>
+                Which planet is known as the Red Planet?
+            </p>
+
+            <div class="quiz-buttons">
+
+                <button class="answer-button" data-answer="wrong">
+                    Venus
+                </button>
+
+                <button class="answer-button" data-answer="correct">
+                    Mars
+                </button>
+
+                <button class="answer-button" data-answer="wrong">
+                    Jupiter
+                </button>
+
+            </div>
+
+            <p id="quiz-result"></p>
+
+        </section>
+
+    </main>
+
+
+    <!-- PLANET MODAL -->
+    <div id="planet-modal" class="modal">
+
+        <div class="modal-content">
+
+            <button id="close-modal" class="close-button">
+                ×
+            </button>
+
+            <h2 id="modal-title">Planet</h2>
+
+            <p id="modal-fact">
+                Planet information will appear here.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Cosmic Explorer</h2>
+
+        <p>
+            An interactive journey through our solar system.
+        </p>
+
+        <a href="#home">Back to Top</a>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
