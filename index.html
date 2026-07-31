@@ -2,117 +2,507 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Cosmic Explorer</title>
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Cosmic Explorer is an interactive educational website about the planets in our solar system."
+    >
+
+    <title>Cosmic Explorer | Explore the Solar System</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- HEADER / NAVIGATION -->
-    <header>
-        <nav>
-            <h1 class="logo">Cosmic Explorer</h1>
+    <!-- Skip link improves keyboard accessibility -->
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
 
-            <ul class="nav-links">
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a class="logo" href="#home">
+                <span aria-hidden="true">✦</span>
+                Cosmic Explorer
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-controls="nav-links"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#planets">Planets</a></li>
                 <li><a href="#facts">Space Facts</a></li>
                 <li><a href="#quiz">Quiz</a></li>
             </ul>
+
         </nav>
+
     </header>
 
 
-    <!-- HERO SECTION -->
-    <main>
+    <main id="main-content">
 
+        <!-- 1. HERO / LANDING SECTION -->
         <section id="home" class="hero">
 
+            <div class="star-field" aria-hidden="true"></div>
+
             <div class="hero-content">
-                <p class="small-title">WELCOME TO SPACE</p>
 
-                <h2>Explore Our Solar System</h2>
-
-                <p>
-                    Travel through space and discover the planets that
-                    make up our solar system.
+                <p class="eyebrow">
+                    An Interactive Journey Through Space
                 </p>
 
-                <a href="#planets" class="explore-button">
-                    Start Exploring
-                </a>
+                <h1>Explore Our Solar System</h1>
+
+                <p class="hero-description">
+                    Discover all eight planets, uncover fascinating
+                    facts, and test your knowledge with an interactive
+                    space quiz.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a class="primary-button" href="#planets">
+                        Start Exploring
+                    </a>
+
+                    <a class="secondary-button" href="#about">
+                        Learn More
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Decorative space illustration -->
+            <div
+                class="hero-illustration"
+                role="img"
+                aria-label="Illustration of a ringed planet surrounded by stars"
+            >
+                <div class="hero-planet"></div>
+                <div class="hero-ring"></div>
+                <span class="orbit-dot orbit-dot-one"></span>
+                <span class="orbit-dot orbit-dot-two"></span>
             </div>
 
         </section>
 
 
-        <!-- PLANETS -->
-        <section id="planets" class="section">
+        <!-- 2. ABOUT SECTION -->
+        <section id="about" class="content-section about-section">
 
-            <h2>Explore the Planets</h2>
+            <div class="section-heading">
 
-            <p class="section-intro">
-                Select a planet to discover an interesting fact.
-            </p>
+                <p class="eyebrow">About the Experience</p>
+
+                <h2>Begin Your Cosmic Journey</h2>
+
+                <p>
+                    Cosmic Explorer is an educational website designed
+                    to make learning about the solar system simple,
+                    interactive, and visually engaging.
+                </p>
+
+            </div>
+
+            <div class="about-grid">
+
+                <article class="about-card">
+
+                    <span class="feature-icon" aria-hidden="true">🪐</span>
+
+                    <h3>Explore</h3>
+
+                    <p>
+                        Browse all eight planets and select any card
+                        to view additional information.
+                    </p>
+
+                </article>
+
+                <article class="about-card">
+
+                    <span class="feature-icon" aria-hidden="true">🔭</span>
+
+                    <h3>Learn</h3>
+
+                    <p>
+                        Discover facts about temperature, moons,
+                        distance, orbit length, and planet type.
+                    </p>
+
+                </article>
+
+                <article class="about-card">
+
+                    <span class="feature-icon" aria-hidden="true">🚀</span>
+
+                    <h3>Test Yourself</h3>
+
+                    <p>
+                        Complete a five-question quiz and receive
+                        immediate feedback and a final score.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- 3. PLANET GALLERY -->
+        <section id="planets" class="content-section planet-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">Planet Gallery</p>
+
+                <h2>Meet the Eight Planets</h2>
+
+                <p>
+                    Select a planet to open its information window.
+                </p>
+
+            </div>
 
             <div class="planet-grid">
 
+                <!-- MERCURY -->
                 <article class="planet-card">
-                    <div class="planet mercury"></div>
-                    <h3>Mercury</h3>
-                    <p>The closest planet to the Sun.</p>
 
-                    <button
-                        class="planet-button"
-                        data-planet="Mercury"
-                        data-fact="Mercury is the smallest planet in our solar system and completes an orbit around the Sun in only 88 Earth days.">
-                        Explore Mercury
-                    </button>
+                    <div
+                        class="planet-visual mercury"
+                        role="img"
+                        aria-label="Illustration of Mercury"
+                    ></div>
+
+                    <div class="planet-card-content">
+
+                        <p class="planet-number">Planet 01</p>
+
+                        <h3>Mercury</h3>
+
+                        <p>
+                            The smallest planet and the closest planet
+                            to the Sun.
+                        </p>
+
+                        <button
+                            class="planet-button"
+                            type="button"
+                            data-planet="Mercury"
+                            data-type="Rocky planet"
+                            data-distance="57.9 million km from the Sun"
+                            data-temperature="Average temperature: 167°C"
+                            data-moons="Moons: 0"
+                            data-year="Length of year: 88 Earth days"
+                            data-fact="Mercury experiences extreme temperature changes because it has almost no atmosphere to hold heat."
+                        >
+                            Explore Mercury
+                        </button>
+
+                    </div>
+
                 </article>
 
 
+                <!-- VENUS -->
                 <article class="planet-card">
-                    <div class="planet venus"></div>
-                    <h3>Venus</h3>
-                    <p>The hottest planet in our solar system.</p>
 
-                    <button
-                        class="planet-button"
-                        data-planet="Venus"
-                        data-fact="Venus is covered by thick clouds that trap heat, making it the hottest planet in the solar system.">
-                        Explore Venus
-                    </button>
+                    <div
+                        class="planet-visual venus"
+                        role="img"
+                        aria-label="Illustration of Venus"
+                    ></div>
+
+                    <div class="planet-card-content">
+
+                        <p class="planet-number">Planet 02</p>
+
+                        <h3>Venus</h3>
+
+                        <p>
+                            A cloudy world and the hottest planet in
+                            the solar system.
+                        </p>
+
+                        <button
+                            class="planet-button"
+                            type="button"
+                            data-planet="Venus"
+                            data-type="Rocky planet"
+                            data-distance="108.2 million km from the Sun"
+                            data-temperature="Average temperature: 464°C"
+                            data-moons="Moons: 0"
+                            data-year="Length of year: 225 Earth days"
+                            data-fact="Venus rotates in the opposite direction from most planets, so the Sun would appear to rise in the west."
+                        >
+                            Explore Venus
+                        </button>
+
+                    </div>
+
                 </article>
 
 
+                <!-- EARTH -->
                 <article class="planet-card">
-                    <div class="planet earth"></div>
-                    <h3>Earth</h3>
-                    <p>Our home planet.</p>
 
-                    <button
-                        class="planet-button"
-                        data-planet="Earth"
-                        data-fact="Earth is the only planet currently known to support life and has liquid water covering most of its surface.">
-                        Explore Earth
-                    </button>
+                    <div
+                        class="planet-visual earth"
+                        role="img"
+                        aria-label="Illustration of Earth"
+                    ></div>
+
+                    <div class="planet-card-content">
+
+                        <p class="planet-number">Planet 03</p>
+
+                        <h3>Earth</h3>
+
+                        <p>
+                            Our home planet and the only known world
+                            with life.
+                        </p>
+
+                        <button
+                            class="planet-button"
+                            type="button"
+                            data-planet="Earth"
+                            data-type="Rocky planet"
+                            data-distance="149.6 million km from the Sun"
+                            data-temperature="Average temperature: 15°C"
+                            data-moons="Moons: 1"
+                            data-year="Length of year: 365.25 days"
+                            data-fact="About 71 percent of Earth's surface is covered by water, giving it its blue appearance from space."
+                        >
+                            Explore Earth
+                        </button>
+
+                    </div>
+
                 </article>
 
 
+                <!-- MARS -->
                 <article class="planet-card">
-                    <div class="planet mars"></div>
-                    <h3>Mars</h3>
-                    <p>Known as the Red Planet.</p>
 
-                    <button
-                        class="planet-button"
-                        data-planet="Mars"
-                        data-fact="Mars appears red because iron minerals in its soil oxidize, or rust.">
-                        Explore Mars
-                    </button>
+                    <div
+                        class="planet-visual mars"
+                        role="img"
+                        aria-label="Illustration of Mars"
+                    ></div>
+
+                    <div class="planet-card-content">
+
+                        <p class="planet-number">Planet 04</p>
+
+                        <h3>Mars</h3>
+
+                        <p>
+                            The Red Planet and home to the largest
+                            volcano in the solar system.
+                        </p>
+
+                        <button
+                            class="planet-button"
+                            type="button"
+                            data-planet="Mars"
+                            data-type="Rocky planet"
+                            data-distance="227.9 million km from the Sun"
+                            data-temperature="Average temperature: -65°C"
+                            data-moons="Moons: 2"
+                            data-year="Length of year: 687 Earth days"
+                            data-fact="Mars appears red because iron minerals in its soil have oxidized, or rusted."
+                        >
+                            Explore Mars
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- JUPITER -->
+                <article class="planet-card">
+
+                    <div
+                        class="planet-visual jupiter"
+                        role="img"
+                        aria-label="Illustration of Jupiter"
+                    ></div>
+
+                    <div class="planet-card-content">
+
+                        <p class="planet-number">Planet 05</p>
+
+                        <h3>Jupiter</h3>
+
+                        <p>
+                            The largest planet and a giant world of
+                            swirling storms.
+                        </p>
+
+                        <button
+                            class="planet-button"
+                            type="button"
+                            data-planet="Jupiter"
+                            data-type="Gas giant"
+                            data-distance="778.5 million km from the Sun"
+                            data-temperature="Average temperature: -110°C"
+                            data-moons="Moons: More than 90 known"
+                            data-year="Length of year: About 12 Earth years"
+                            data-fact="Jupiter's Great Red Spot is a massive storm that has been observed for hundreds of years."
+                        >
+                            Explore Jupiter
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SATURN -->
+                <article class="planet-card">
+
+                    <div
+                        class="saturn-wrapper"
+                        role="img"
+                        aria-label="Illustration of Saturn and its rings"
+                    >
+                        <div class="saturn-ring"></div>
+                        <div class="planet-visual saturn"></div>
+                    </div>
+
+                    <div class="planet-card-content">
+
+                        <p class="planet-number">Planet 06</p>
+
+                        <h3>Saturn</h3>
+
+                        <p>
+                            A gas giant famous for its bright and
+                            extensive ring system.
+                        </p>
+
+                        <button
+                            class="planet-button"
+                            type="button"
+                            data-planet="Saturn"
+                            data-type="Gas giant"
+                            data-distance="1.43 billion km from the Sun"
+                            data-temperature="Average temperature: -140°C"
+                            data-moons="Moons: More than 140 known"
+                            data-year="Length of year: About 29 Earth years"
+                            data-fact="Saturn's rings are made of billions of pieces of ice, rock, and dust."
+                        >
+                            Explore Saturn
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- URANUS -->
+                <article class="planet-card">
+
+                    <div
+                        class="planet-visual uranus"
+                        role="img"
+                        aria-label="Illustration of Uranus"
+                    ></div>
+
+                    <div class="planet-card-content">
+
+                        <p class="planet-number">Planet 07</p>
+
+                        <h3>Uranus</h3>
+
+                        <p>
+                            A pale ice giant that rotates almost
+                            completely on its side.
+                        </p>
+
+                        <button
+                            class="planet-button"
+                            type="button"
+                            data-planet="Uranus"
+                            data-type="Ice giant"
+                            data-distance="2.87 billion km from the Sun"
+                            data-temperature="Average temperature: -195°C"
+                            data-moons="Moons: 27 known"
+                            data-year="Length of year: About 84 Earth years"
+                            data-fact="Uranus has an extreme tilt, possibly caused by a massive collision early in its history."
+                        >
+                            Explore Uranus
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- NEPTUNE -->
+                <article class="planet-card">
+
+                    <div
+                        class="planet-visual neptune"
+                        role="img"
+                        aria-label="Illustration of Neptune"
+                    ></div>
+
+                    <div class="planet-card-content">
+
+                        <p class="planet-number">Planet 08</p>
+
+                        <h3>Neptune</h3>
+
+                        <p>
+                            The farthest major planet and home to
+                            extremely powerful winds.
+                        </p>
+
+                        <button
+                            class="planet-button"
+                            type="button"
+                            data-planet="Neptune"
+                            data-type="Ice giant"
+                            data-distance="4.5 billion km from the Sun"
+                            data-temperature="Average temperature: -200°C"
+                            data-moons="Moons: 14 known"
+                            data-year="Length of year: About 165 Earth years"
+                            data-fact="Neptune has the fastest winds in the solar system, reaching more than 2,000 kilometers per hour."
+                        >
+                            Explore Neptune
+                        </button>
+
+                    </div>
+
                 </article>
 
             </div>
@@ -120,75 +510,251 @@
         </section>
 
 
-        <!-- SPACE FACTS -->
-        <section id="facts" class="facts-section">
+        <!-- 4. SPACE FACTS -->
+        <section id="facts" class="content-section facts-section">
 
-            <div class="facts-content">
+            <div class="section-heading">
 
-                <h2>Did You Know?</h2>
+                <p class="eyebrow">Did You Know?</p>
 
-                <p>
-                    Our solar system formed approximately 4.6 billion
-                    years ago. It contains the Sun, eight planets,
-                    dwarf planets, moons, asteroids, and comets.
-                </p>
+                <h2>Solar System Facts</h2>
 
                 <p>
-                    Jupiter is the largest planet, while Mercury is
-                    the smallest.
+                    Our planetary neighborhood is filled with enormous
+                    distances, unusual weather, and unexpected worlds.
                 </p>
+
+            </div>
+
+            <div class="facts-grid">
+
+                <article class="fact-card">
+                    <p class="fact-number">4.6</p>
+                    <h3>Billion Years Old</h3>
+                    <p>
+                        Scientists estimate that our solar system formed
+                        approximately 4.6 billion years ago.
+                    </p>
+                </article>
+
+                <article class="fact-card">
+                    <p class="fact-number">8</p>
+                    <h3>Major Planets</h3>
+                    <p>
+                        The planets include four rocky worlds, two gas
+                        giants, and two ice giants.
+                    </p>
+                </article>
+
+                <article class="fact-card">
+                    <p class="fact-number">99.8%</p>
+                    <h3>Solar System Mass</h3>
+                    <p>
+                        The Sun contains almost all the mass in the
+                        solar system.
+                    </p>
+                </article>
+
+                <article class="fact-card">
+                    <p class="fact-number">1</p>
+                    <h3>Known Living World</h3>
+                    <p>
+                        Earth is currently the only planet known to
+                        support life.
+                    </p>
+                </article>
 
             </div>
 
         </section>
 
 
-        <!-- QUIZ PREVIEW -->
-        <section id="quiz" class="section quiz-section">
+        <!-- 5. QUIZ SECTION -->
+        <section id="quiz" class="content-section quiz-section">
 
-            <h2>Test Your Space Knowledge</h2>
+            <div class="section-heading">
 
-            <p>
-                Which planet is known as the Red Planet?
-            </p>
+                <p class="eyebrow">Interactive Challenge</p>
 
-            <div class="quiz-buttons">
+                <h2>Test Your Space Knowledge</h2>
 
-                <button class="answer-button" data-answer="wrong">
-                    Venus
-                </button>
-
-                <button class="answer-button" data-answer="correct">
-                    Mars
-                </button>
-
-                <button class="answer-button" data-answer="wrong">
-                    Jupiter
-                </button>
+                <p>
+                    Answer five questions and see how much you learned
+                    during your journey.
+                </p>
 
             </div>
 
-            <p id="quiz-result"></p>
+            <div class="quiz-container">
+
+                <div class="quiz-status">
+
+                    <p id="question-progress">
+                        Question 1 of 5
+                    </p>
+
+                    <p id="score-display">
+                        Score: 0
+                    </p>
+
+                </div>
+
+                <div
+                    class="progress-track"
+                    aria-hidden="true"
+                >
+                    <div
+                        class="progress-bar"
+                        id="progress-bar"
+                    ></div>
+                </div>
+
+                <div id="quiz-content">
+
+                    <h3 id="question-text">
+                        Quiz question appears here.
+                    </h3>
+
+                    <div
+                        id="answer-options"
+                        class="answer-options"
+                    ></div>
+
+                    <p
+                        id="quiz-feedback"
+                        class="quiz-feedback"
+                        aria-live="polite"
+                    ></p>
+
+                    <button
+                        id="next-question"
+                        class="primary-button next-button"
+                        type="button"
+                        hidden
+                    >
+                        Next Question
+                    </button>
+
+                </div>
+
+                <div
+                    id="quiz-results"
+                    class="quiz-results"
+                    hidden
+                >
+
+                    <span
+                        class="result-icon"
+                        id="result-icon"
+                        aria-hidden="true"
+                    >
+                        🚀
+                    </span>
+
+                    <h3>Mission Complete!</h3>
+
+                    <p id="final-score"></p>
+
+                    <p id="final-message"></p>
+
+                    <button
+                        id="restart-quiz"
+                        class="primary-button"
+                        type="button"
+                    >
+                        Try Again
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CLOSING CALL TO ACTION -->
+        <section class="closing-section">
+
+            <div>
+
+                <p class="eyebrow">Continue Exploring</p>
+
+                <h2>The Universe Is Full of Possibilities</h2>
+
+                <p>
+                    Return to the planet gallery and continue discovering
+                    the worlds that orbit our Sun.
+                </p>
+
+                <a class="primary-button" href="#planets">
+                    Revisit the Planets
+                </a>
+
+            </div>
 
         </section>
 
     </main>
 
 
-    <!-- PLANET MODAL -->
-    <div id="planet-modal" class="modal">
+    <!-- PLANET INFORMATION MODAL -->
+    <div
+        id="planet-modal"
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+        aria-describedby="modal-description"
+        hidden
+    >
 
         <div class="modal-content">
 
-            <button id="close-modal" class="close-button">
+            <button
+                id="close-modal"
+                class="close-button"
+                type="button"
+                aria-label="Close planet information"
+            >
                 ×
             </button>
 
-            <h2 id="modal-title">Planet</h2>
+            <p class="eyebrow">Planet Profile</p>
 
-            <p id="modal-fact">
+            <h2 id="modal-title">Planet Name</h2>
+
+            <p id="modal-description" class="modal-introduction">
                 Planet information will appear here.
             </p>
+
+            <dl class="planet-details">
+
+                <div>
+                    <dt>Planet Type</dt>
+                    <dd id="modal-type"></dd>
+                </div>
+
+                <div>
+                    <dt>Distance</dt>
+                    <dd id="modal-distance"></dd>
+                </div>
+
+                <div>
+                    <dt>Temperature</dt>
+                    <dd id="modal-temperature"></dd>
+                </div>
+
+                <div>
+                    <dt>Moons</dt>
+                    <dd id="modal-moons"></dd>
+                </div>
+
+                <div>
+                    <dt>Orbit</dt>
+                    <dd id="modal-year"></dd>
+                </div>
+
+            </dl>
 
         </div>
 
@@ -196,15 +762,63 @@
 
 
     <!-- FOOTER -->
-    <footer>
+    <footer class="site-footer">
 
-        <h2>Cosmic Explorer</h2>
+        <div class="footer-content">
 
-        <p>
-            An interactive journey through our solar system.
-        </p>
+            <div>
 
-        <a href="#home">Back to Top</a>
+                <a class="logo footer-logo" href="#home">
+                    <span aria-hidden="true">✦</span>
+                    Cosmic Explorer
+                </a>
+
+                <p>
+                    An interactive educational journey through our
+                    solar system.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h2 class="footer-heading">Explore</h2>
+
+                <ul class="footer-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#planets">Planets</a></li>
+                    <li><a href="#facts">Facts</a></li>
+                    <li><a href="#quiz">Quiz</a></li>
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h2 class="footer-heading">Credits</h2>
+
+                <p>
+                    Designed and developed by Rebekah Spiegelman.
+                </p>
+
+                <p>
+                    Planet information based on educational astronomy
+                    resources. Planet illustrations were created with CSS.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Cosmic Explorer
+            </p>
+
+            <a href="#home">Back to Top ↑</a>
+
+        </div>
 
     </footer>
 
